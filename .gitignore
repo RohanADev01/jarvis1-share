@@ -1,0 +1,8 @@
+# Personal task data (daily files, weekly summaries)
+tasks/*/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS files
+.DS_Store
